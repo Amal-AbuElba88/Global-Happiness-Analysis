@@ -56,6 +56,24 @@ Generated insightful data visualizations utilizing `matplotlib` and `seaborn`:
 * **Cleaned Dataset Output:** Saved as `Happiness_Combined_Cleaned.csv`
 * **Project Report:** Full analysis available in [`programming language(lab)-Report.pdf`](./programming%20language\(lab\)-Report.pdf)
 
+## Visualizations
+
+### Correlation heatmap
+
+GDP per capita shows the strongest correlation with happiness score, at about 0.79.
+
+![Correlation heatmap](docs/images/correlation-heatmap.jpg)
+
+### GDP per capita vs happiness
+
+![GDP per capita vs happiness score](docs/images/gdp-vs-happiness.png)
+
+### Economic Happiness Index regression
+
+The composite index model reached an R² of about 0.72, up from about 0.59 for GDP alone.
+
+![Economic Happiness Index regression](docs/images/economic-index-regression.jpg)
+
 ## Key results
 
 - Combined about 600 country-year records from 2015 to 2018.
